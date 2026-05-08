@@ -1,42 +1,27 @@
-# OpenAlgo - Open Source Algorithmic Trading Platform
+# Quantonomous - Open Source Algorithmic Trading Platform
 
 <div align="center">
 
-[![PyPI Downloads](https://static.pepy.tech/badge/openalgo)](https://pepy.tech/projects/openalgo)
-[![PyPI Downloads](https://static.pepy.tech/badge/openalgo/month)](https://pepy.tech/projects/openalgo)
-[![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/openalgoHQ)](https://twitter.com/openalgoHQ)
-[![YouTube Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCw7eVneIEyiTApy4RtxrJsQ)](https://www.youtube.com/@openalgo)
-[![Discord](https://img.shields.io/discord/1219847221055455263)](https://discord.com/invite/UPh7QPsNhP)
+*A rebranded fork of [OpenAlgo](https://github.com/marketcalls/openalgo) by marketcalls, licensed under AGPL-3.0*
 
 </div>
 
-## What is OpenAlgo?
+## What is Quantonomous?
 
-OpenAlgo is a free, open source, self-hosted **trading platform** — not just a broker bridge. Built on Python Flask + React 19, it gives traders a full-stack environment to **design, host, and execute strategies** across **30+ Indian brokers** through a single unified API. Whether you write Python, prefer drag-and-drop, or trade options exclusively, OpenAlgo gives you a first-class workflow without tying you to any single broker or vendor.
+Quantonomous is a free, open source, self-hosted **trading platform** — not just a broker bridge. Built on Python Flask + React 19, it gives traders a full-stack environment to **design, host, and execute strategies** across **30+ Indian brokers** through a single unified API. Whether you write Python, prefer drag-and-drop, or trade options exclusively, Quantonomous gives you a first-class workflow without tying you to any single broker or vendor.
 
-OpenAlgo is no longer just "an API layer in front of your broker." Today it is **four products in one self-hosted instance** — sharing one broker session, one WebSocket feed, and one database — covering the complete journey from idea → backtest → live trade.
+Quantonomous is **four products in one self-hosted instance** — sharing one broker session, one WebSocket feed, and one database — covering the complete journey from idea → backtest → live trade.
 
-## Four Ways to Trade with OpenAlgo
+## Four Ways to Trade with Quantonomous
 
 | Surface | Route | Who it's for |
 | --- | --- | --- |
-| **Unified Broker API** | `/api/v1/` | External platforms — TradingView, Amibroker, ChartInk, Excel, Google Sheets, Python, Java, Go, .NET, Node.js, MetaTrader, GoCharting, N8N. One API, 30+ brokers. |
+| **Unified Broker API** | `/api/v1/` | External platforms - TradingView, Amibroker, ChartInk, Excel, Google Sheets, Python, Java, Go, .NET, Node.js, MetaTrader, GoCharting, N8N. One API, 30+ brokers. |
 | **Python Strategy Host** | `/python` | Traders who code — paste any Python script into the in-browser CodeMirror editor, schedule it on IST start/stop times, run multiple strategies in parallel with process isolation, watch real-time logs. No external server, no Docker, no cron. |
 | **Flow — No-Code Strategy Builder** | `/flow` | Traders who don't code — drag-and-drop nodes for market data, indicators, conditions, order execution, and notifications. Webhook triggers for TradingView and external signals built in. JSON import/export for sharing strategies. |
 | **Options Trading Suite** | `/tools` | Options traders — twelve built-in analytical tools (Strategy Builder with payoff diagrams & live Greeks, Option Chain, IV Smile, Max Pain, Vol Surface, GEX dashboard, OI Tracker, OI Profile, Straddle Chart, Straddle PnL simulator, Option Greeks history). Each one streams from your connected broker. |
 
 Every surface above runs on the same Sandbox engine (₹1 Crore sandbox capital, exchange-aligned auto square-off) so you can sandbox-trade *any* of these flows before going live. Real-time dashboards, PnL tracker, latency monitor, Telegram alerts, and the AI / MCP server work uniformly across all four.
-
-## Video Tutorial
-
-[![What is OpenAlgo](https://img.youtube.com/vi/LhbXWlUtCcM/0.jpg)](https://www.youtube.com/watch?v=LhbXWlUtCcM)
-
-## Quick Links
-
-- **Documentation**: [docs.openalgo.in](https://docs.openalgo.in)
-- **Installation Guide**: [Getting Started](https://docs.openalgo.in/installation-guidelines/getting-started)
-- **Upgrade Guide**: [Upgrade Instructions](https://docs.openalgo.in/installation-guidelines/getting-started/upgrade)
-- **Why OpenAlgo**: [Why Build with OpenAlgo](https://docs.openalgo.in/why-to-build-with-openalgo)
 
 
 ## Python Compatibility
@@ -138,7 +123,7 @@ Complete testing environment with ₹1 Crore sandbox capital:
 - Auto square-off at exchange timings
 - Separate database for complete isolation
 
-[API Analyzer Documentation](https://docs.openalgo.in/new-features/api-analyzer)
+[API Analyzer Documentation (upstream)](https://docs.openalgo.in/new-features/api-analyzer)
 
 ### Action Center
 Order approval workflow for manual control:
@@ -147,10 +132,10 @@ Order approval workflow for manual control:
 - Complete audit trail with IST timestamps
 - Approve individual orders or bulk approve all
 
-[Action Center Documentation](https://docs.openalgo.in/new-features/action-center)
+[Action Center Documentation (upstream)](https://docs.openalgo.in/new-features/action-center)
 
 ### Python Strategy Host (`/python`)
-Host and run your Python strategies directly inside OpenAlgo — no separate VM, no cron, no Docker:
+Host and run your Python strategies directly inside Quantonomous — no separate VM, no cron, no Docker:
 - Built-in code editor powered by **CodeMirror** with Python syntax highlighting and themes
 - Run multiple strategies in parallel with **full process isolation**
 - Automated **IST-based scheduling** with start/stop times and per-day-of-week control
@@ -170,7 +155,7 @@ Connect AI assistants for natural language trading:
 - Compatible with Claude Desktop, Cursor, Windsurf, ChatGPT
 - Execute trades using natural language commands
 - Full trading capabilities: orders, positions, market data
-- Local and secure integration with your OpenAlgo instance
+- Local and secure integration with your Quantonomous instance
 
 ### Telegram Bot Integration
 Real-time notifications and command execution:
@@ -188,9 +173,9 @@ Real-time notifications and command execution:
 
 **PnL Tracker**: Real-time profit/loss with interactive charts powered by TradingView Lightweight Charts
 
-[PnL Tracker Documentation](https://docs.openalgo.in/new-features/pnl-tracker)
+[PnL Tracker Documentation (upstream)](https://docs.openalgo.in/new-features/pnl-tracker)
 
-[Traffic & Latency Monitor Documentation](https://docs.openalgo.in/new-features/traffic-latency-monitor)
+[Traffic & Latency Monitor Documentation (upstream)](https://docs.openalgo.in/new-features/traffic-latency-monitor)
 
 ### Enterprise-Grade Security
 **Password Security**: Argon2 hashing (Password Hashing Competition winner)
@@ -274,9 +259,9 @@ Receive your strategy alerts directly to **Telegram** for all platforms.
 - **SQLite** - 4 separate databases (main, logs, latency, sandbox)
 - **DuckDB** - Historical market data (Historify)
 
-## Official SDKs
+## Compatible SDKs
 
-OpenAlgo provides officially supported client libraries for application development and system-level integrations:
+Quantonomous is API-compatible with the upstream OpenAlgo SDKs:
 
 | Language / Platform | Repository |
 |---------------------|------------|
@@ -286,20 +271,6 @@ OpenAlgo provides officially supported client libraries for application developm
 | Rust | [openalgo-rust](https://github.com/marketcalls/openalgo-rust) |
 | .NET / C# | [openalgo.NET](https://github.com/marketcalls/openalgo.NET) |
 | Go | [openalgo-go](https://github.com/marketcalls/openalgo-go) |
-
-## OpenAlgo FOSS Ecosystem
-
-OpenAlgo is part of a larger open-source trading ecosystem:
-
-- **OpenAlgo Core**: This repository (Python Flask + React)
-- **Historify**: Stock market data management platform
-- **Official SDKs**: Python, Node.js, Java, Rust, .NET, Go (see above)
-- **Excel Add-in**: Direct Excel integration
-- **MCP Server**: AI agents integration
-- **Chrome Plugin**: Browser-based tools
-- **Fast Scalper**: High-performance trading (Rust + Tauri)
-- **Web Portal**: Modern UI (NextJS + ShadcnUI)
-- **Documentation**: Comprehensive guides on [Gitbook](https://docs.openalgo.in/mini-foss-universe)
 
 ## Installation
 
@@ -312,19 +283,22 @@ OpenAlgo is part of a larger open-source trading ecosystem:
 
 ### Quick Start with UV
 
-OpenAlgo uses the modern `uv` package manager for faster, more reliable installations:
+Quantonomous uses the modern `uv` package manager for faster, more reliable installations:
 
 ```bash
 # Clone the repository
-git clone https://github.com/marketcalls/openalgo.git
-cd openalgo
+git clone https://github.com/johnmungandiall/tratonomous.git
+cd tratonomous
 
 # Install UV package manager
 pip install uv
 
 # Configure environment
 cp .sample.env .env
-# Edit .env with your broker API credentials as per documentation
+# Edit .env with your broker API credentials
+
+# Build the React frontend
+cd frontend && npm install && npm run build && cd ..
 
 # Run the application using UV
 uv run app.py
@@ -332,11 +306,11 @@ uv run app.py
 
 The application will be available at `http://127.0.0.1:5000`
 
-For detailed installation instructions, deployment options (Docker, AWS, etc.), and configuration guides, visit [docs.openalgo.in/installation-guidelines/getting-started](https://docs.openalgo.in/installation-guidelines/getting-started)
+For upstream documentation on deployment options (Docker, AWS, etc.), visit [docs.openalgo.in/installation-guidelines/getting-started](https://docs.openalgo.in/installation-guidelines/getting-started)
 
 ## API Documentation
 
-Complete API reference and examples:
+Complete API reference and examples (upstream docs):
 - **API Documentation**: [docs.openalgo.in/api-documentation/v1](https://docs.openalgo.in/api-documentation/v1)
 - **Symbol Format**: [docs.openalgo.in/symbol-format](https://docs.openalgo.in/symbol-format)
 
@@ -356,7 +330,7 @@ Complete API reference and examples:
 
 ## Documentation
 
-Comprehensive documentation is available at [docs.openalgo.in](https://docs.openalgo.in):
+Upstream documentation is available at [docs.openalgo.in](https://docs.openalgo.in):
 - API Reference with examples
 - Broker-specific guides
 - Security best practices
@@ -376,14 +350,14 @@ We welcome contributions! To contribute:
 
 ## Community & Support
 
-- **Discord**: [Join our community](https://www.openalgo.in/discord)
-- **Twitter/X**: [@openalgoHQ](https://twitter.com/openalgoHQ)
-- **YouTube**: [@openalgo](https://www.youtube.com/@openalgo)
-- **GitHub Issues**: [Report bugs or request features](https://github.com/marketcalls/openalgo/issues)
+- **GitHub Issues**: [Report bugs or request features](https://github.com/johnmungandiall/tratonomous/issues)
+- **Upstream OpenAlgo Discord**: [Join community](https://www.openalgo.in/discord)
 
 ## License
 
-OpenAlgo is released under the **AGPL V3.0 License**. See [LICENSE](LICENSE) for details.
+Quantonomous is released under the **AGPL-3.0 License**, in compliance with the original [OpenAlgo](https://github.com/marketcalls/openalgo) project by [marketcalls](https://github.com/marketcalls). See [LICENSE](LICENSE) for details.
+
+This project is a fork of OpenAlgo. Per the AGPL-3.0 license terms, all modifications are open source and the original project is credited.
 
 ## Credits & Acknowledgments
 
@@ -437,10 +411,6 @@ OpenAlgo is built upon the shoulders of giants. We extend our gratitude to all t
 - **[react-resizable-panels](https://github.com/bvaughn/react-resizable-panels)** - MIT License - Resizable panel layouts
 - **[html2canvas-pro](https://html2canvas.hertzen.com)** - MIT License - Screenshot generation
 
-## Repo Activity
-
-![Alt](https://repobeats.axiom.co/api/embed/0b6b18194a3089cb47ab8ae588caabb14aa9972b.svg "Repobeats analytics image")
-
 ## Disclaimer
 
 **This software is for educational purposes only. Do not risk money which you are afraid to lose. USE THE SOFTWARE AT YOUR OWN RISK. THE AUTHORS AND ALL AFFILIATES ASSUME NO RESPONSIBILITY FOR YOUR TRADING RESULTS.**
@@ -449,4 +419,4 @@ Always test your strategies in Analyzer Mode before deploying with real money. P
 
 ---
 
-Built with ❤️ by traders, for traders. Making algorithmic trading accessible to everyone.
+Quantonomous — a fork of [OpenAlgo](https://github.com/marketcalls/openalgo) by marketcalls. Built with care by traders, for traders.
