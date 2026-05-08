@@ -89,6 +89,8 @@ def copy_from_dataframe(df):
 def download_csv_kotak_data(output_path):
     logger.info("Downloading Master Contract CSV Files")
 
+    os.makedirs(output_path, exist_ok=True)
+
     # URLs of the CSV files to be downloaded
     csv_urls = get_kotak_master_filepaths()
     logger.info(f"Master contract URLs: {csv_urls}")
