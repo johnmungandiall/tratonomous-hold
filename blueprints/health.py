@@ -88,8 +88,8 @@ def simple_health():
                 {
                     "status": health_status["status"],
                     "version": "1.0",
-                    "serviceId": "openalgo",
-                    "description": "OpenAlgo Trading Platform",
+                    "serviceId": "quantonomous",
+                    "description": "Quantonomous Trading Platform",
                 }
             ),
             status_code,
@@ -217,8 +217,8 @@ def detailed_health_check():
                 {
                     "status": overall_status,
                     "version": "1.0",
-                    "serviceId": "openalgo",
-                    "description": "OpenAlgo Trading Platform",
+                    "serviceId": "quantonomous",
+                    "description": "Quantonomous Trading Platform",
                     "checks": checks,
                 }
             ),

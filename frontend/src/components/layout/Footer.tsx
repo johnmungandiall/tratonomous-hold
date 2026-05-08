@@ -41,7 +41,7 @@ export function Footer({ className }: FooterProps) {
               target="_blank"
               rel="noopener noreferrer"
             >
-              www.openalgo.in
+              Quantonomous
             </a>
           </div>
           <span className="hidden md:inline">|</span>
